@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harborweaponsmith27.github.io/fps-optimizer-universal-game-performance-proc/sitemap.xml
